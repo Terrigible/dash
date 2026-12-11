@@ -261,7 +261,7 @@ def test_async_cbsc004_callback_using_unloaded_async_component(dash_duo):
     assert dash_duo.get_logs() == []
 
 
-@pytest.mark.parametrize("engine", ["json", "orjson"])
+@pytest.mark.parametrize("engine", ["json", "fastsimdjson"])
 def test_async_cbsc005_children_types(dash_duo, engine):
     if not is_dash_async():
         return
@@ -294,7 +294,7 @@ def test_async_cbsc005_children_types(dash_duo, engine):
             dash_duo.wait_for_text_to_equal("#out", text)
 
 
-@pytest.mark.parametrize("engine", ["json", "orjson"])
+@pytest.mark.parametrize("engine", ["json", "fastsimdjson"])
 def test_async_cbsc006_array_of_objects(dash_duo, engine):
     if not is_dash_async():
         return

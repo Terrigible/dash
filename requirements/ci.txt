@@ -1,5 +1,6 @@
 # Dependencies used by CI on github.com/plotly/dash
 black==22.3.0
+fastsimdjson>=2.2.0
 flake8==7.3.0
 flaky==3.8.1
 flask-talisman==1.1.0
@@ -9,7 +10,6 @@ mimesis<=22.2.0
 mock==5.2.0
 msgspec  # dash[shared_storage]
 numpy<=2.5.4
-orjson>=3.10.11
 openpyxl
 pandas>=1.4.0
 pyarrow
