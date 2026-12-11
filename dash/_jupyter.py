@@ -387,12 +387,12 @@ class JupyterDash:
 
         dashboard_url = f"{server_url}{requests_pathname_prefix}"
 
-        # prevent partial import of orjson when it's installed and mode=jupyterlab
+        # prevent partial import of fastsimdjson when it's installed and mode=jupyterlab
         # TODO: why do we need this? Why only in this mode? Importing here in
         # all modes anyway, in case there's a way it can pop up in another mode
         try:
             # pylint: disable=C0415,W0611
-            import orjson  # noqa: F401
+            import fastsimdjson  # noqa: F401
         except ImportError:
             pass
 
